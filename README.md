@@ -13,9 +13,9 @@ AI Engineer and lead developer at **dti digital**, in Brazil. I lead a six-perso
 
 ## Stack
 
-**Languages:** TypeScript, JavaScript, Python, SQL
-**Front end:** React, Vite, Tailwind CSS
-**Back end:** Node.js, Express, FastAPI
-**AI:** Azure OpenAI, LlamaIndex, pgvector, MCP, Langfuse, Claude Code
-**Data and cloud:** SQL Server, PostgreSQL, Azure, Terraform, Docker, Azure DevOps
-**Testing:** Vitest, Testing Library, Jest, pytest, Playwright
+- **Languages:** TypeScript, JavaScript, Python, SQL
+- **Front end:** React, Vite, Tailwind CSS
+- **Back end:** Node.js, Express, FastAPI
+- **AI:** Azure OpenAI, LlamaIndex, pgvector, MCP, Langfuse, Claude Code
+- **Data and cloud:** SQL Server, PostgreSQL, Azure, Terraform, Docker, Azure DevOps
+- **Testing:** Vitest, Testing Library, Jest, pytest, Playwright
