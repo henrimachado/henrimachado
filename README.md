@@ -19,5 +19,3 @@ AI Engineer and lead developer at **dti digital**, in Brazil. I lead a six-perso
 **AI:** Azure OpenAI, LlamaIndex, pgvector, MCP, Langfuse, Claude Code
 **Data and cloud:** SQL Server, PostgreSQL, Azure, Terraform, Docker, Azure DevOps
 **Testing:** Vitest, Testing Library, Jest, pytest, Playwright
-
-Most of my work lives in private repositories; the portfolio tells the stories behind it.
